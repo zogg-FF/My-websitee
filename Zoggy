@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Game Hub</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial;
+      background: #121212;
+      color: white;
+      text-align: center;
+    }
+
+    header {
+      background: #1f1f1f;
+      padding: 20px;
+      font-size: 28px;
+    }
+
+    .games {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+      padding: 20px;
+    }
+
+    .game {
+      background: #222;
+      padding: 15px;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+
+    .game:hover {
+      background: #333;
+      transform: scale(1.05);
+    }
+
+    iframe {
+      width: 90%;
+      height: 500px;
+      border: none;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+
+<header>🎮 My Game Hub</header>
+
+<div class="games">
+  <div class="game" onclick="loadGame('https://example.com')">
+    Game 1
+  </div>
+  
+  <div class="game" onclick="loadGame('https://example.com')">
+    Game 2
+  </div>
+
+  <div class="game" onclick="loadGame('https://example.com')">
+    Game 3
+  </div>
+</div>
+
+<iframe id="gameFrame"></iframe>
+
+<script>
+  function loadGame(url) {
+    document.getElementById("gameFrame").src = url;
+  }
+</script>
+
+</body>
+</html>
